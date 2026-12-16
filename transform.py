@@ -22,7 +22,7 @@ API_KEY = os.environ.get("EI_PROJECT_API_KEY")
 INGESTION_HOST = os.environ.get("EI_INGESTION_HOST", "edgeimpulse.com")
 
 # these are the three arguments that we get in
-parser = argparse.ArgumentParser(description='Use OpenAI Whisper to generate a voice dataset for classification from phrases')
+parser = argparse.ArgumentParser(description='Use OpenAI TTS to generate a voice dataset for classification from phrases')
 parser.add_argument('--phrase', type=str, required=True, help="Phrases for which to generate voice samples")
 parser.add_argument('--label', type=str, required=True, help="Label for the audio samples")
 parser.add_argument('--samples', type=int, required=True, help="Number of samples to generate")
@@ -129,5 +129,5 @@ for i in range(base_samples_number):
 
     except Exception as e:
         print('')
-        print('Failed to complete Whisper generation:', e)
+        print('Failed to complete TTS generation:', e)
         exit(1)

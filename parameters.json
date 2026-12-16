@@ -2,7 +2,7 @@
     "version": 1,
     "type": "synthetic-data",
     "info": {
-        "name": "Whisper Synthetic Voice Generator",
+        "name": "TTS Synthetic Voice Generator",
         "description": "Uses OpenAI's text-to-speech model to generate synthetic voice samples. Very useful for building keyword spotting models for arbitrary keywords."
     },
     "parameters": [

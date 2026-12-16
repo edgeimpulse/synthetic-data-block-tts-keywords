@@ -1,6 +1,6 @@
-# Whisper Voice Synthesis Block for Edge Impulse
+# OpenAI TTS Voice Synthesis Block for Edge Impulse
 
-This is a transformation block that uses Whisper to generate synthetic data for your Edge Impulse project.
+This is a transformation block that uses OpenAI text-to-speech (TTS) to generate synthetic data for your Edge Impulse project.
 
 Input parameters:
 
@@ -28,8 +28,8 @@ Input parameters:
 
     ? Choose a type of block Transformation block
     ? Choose an option Create a new block
-    ? Enter the name of your block Whisper Voice Generator
-    ? Enter the description of your block Use the Whisper Voice  to generate new images. Takes in --phrase, --label, --sample, --voice and --model
+    ? Enter the name of your block TTS Voice Generator
+    ? Enter the description of your block Use OpenAI TTS to generate new voice samples. Takes in --phrase, --label, --sample, --voice and --model
     ? What type of data does this block operate on? Standalone (runs the container, but no files / data items passed in)
     ? Which buckets do you want to mount into this block (will be mounted under /mnt/s3fs/BUCKET_NAME, you can change these mount points in the St
     udio)?
