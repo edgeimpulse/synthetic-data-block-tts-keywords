@@ -1,6 +1,6 @@
 # OpenAI TTS Voice Synthesis Block for Edge Impulse
 
-This is a transformation block that uses OpenAI text-to-speech (TTS) to generate synthetic data for your Edge Impulse project.
+This is a synthetic data block that uses OpenAI text-to-speech (TTS) to generate audio data for your Edge Impulse project.
 
 Input parameters:
 
